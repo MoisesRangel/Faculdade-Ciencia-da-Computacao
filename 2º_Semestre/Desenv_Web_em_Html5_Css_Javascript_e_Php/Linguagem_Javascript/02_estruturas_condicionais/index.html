@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prática 02: Estruturas Condicionais</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="container">
+            <h1>Controle de Acesso - Evento Tech</h1>
+
+            <div class="campo">
+                <label for="idade">Idade do visitante</label>
+                <input type="number" id="idade" placeholder="Ex: 20">
+            </div>
+
+            <div class="campo">
+                <label for="categoria">Tipo de Ingresso:</label>
+                <select id="categoria">
+                    <option value="">Selecione...</option>
+                    <option value="estudante">Estudante (Meia - R$40,00)</option>
+                    <option value="inteira">Inteira (R$80,00)</option>
+                    <option value="vip">Área VIP (R$150,00)</option>
+                </select>
+            </div>
+
+            <div class="campo-check">
+                <input type="checkbox" id="acompanhado">
+                <label for="acompanhado">Está acompanhado por responsável maior de idade</label>
+            </div>
+
+            <div class="campo-check">
+                <input type="checkbox" id="bloqueado">
+                <label for="bloqueado">Cadastro com pendência / Bloqueado</label>
+            </div>
+
+            <button id="btnVerificar">Verificar Acesso</button>
+
+            <div id="painelResultado" class="Resultado oculto"></div>
+
+            <script src="script.js"></script>
+        </main>
+    </body>
+</html>
