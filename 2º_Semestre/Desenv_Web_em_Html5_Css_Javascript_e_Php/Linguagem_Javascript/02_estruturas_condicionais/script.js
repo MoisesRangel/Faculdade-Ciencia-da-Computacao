@@ -17,17 +17,22 @@ const verificarAcesso = () => {
         return;
     }
 
+    let valorIngresso = 0;
     let statusEntrada = ""
-    if (idade >=18) {
+
+    if (idade >=18 && idade < 60) {
         statusEntrada = "Entrada liberada (maior de idade)."
+    } else if (idade >= 60){
+        statusEntrada = "Entrada Gratuita (Maior idade recebe gratuidade!"
+        exibirMensagem(`${statusEntrada} <br> Valor a pagar: <strong>R$${valorIngresso},00</strong>`, "aprovado")
+        return;
+
     } else if (idade >=14 && estaAcompanhado) {
         statusEntrada = "Entrada liberada (menor acompanhado por responsável)."
     } else {
         exibirMensagem("Acesso negado: menores de 18 anos precisam ter 14+ e estar acompanhados.", "negado")
         return;
     }
-
-    let valorIngresso = 0;
 
     switch (categoria) {
         case "estudante":
