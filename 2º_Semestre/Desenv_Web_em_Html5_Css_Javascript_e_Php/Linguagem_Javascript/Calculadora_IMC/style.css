@@ -1,0 +1,27 @@
+body {
+    background-color: beige;
+}
+
+.container {
+    background-color: #fff;
+    border: 1px solid #000;
+    margin: center;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.5);
+}
+
+.resultado {
+    border: 1px solid #000;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: blanchedalmond;
+    font-weight: bold;
+    
+}
+
+#btn-calcular {
+    font-weight: bold;
+    font-size: larger;
+}
